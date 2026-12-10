@@ -230,67 +230,78 @@ font-weight: 600;
 }
 
 
-
-.about{
-    max-width :1100px;
-    margin : 20px auto;
-    padding: 0 20px;
+.skills{
+    max-width : 1100px;
+    margin : 80px auto;
+    padding :0 20px;
 }
-.about-card{
-    background-color: #1a1a1a;
-    border: 2px solid white;
-    border-radius: 16px;
-    padding: 40px;
+.skill-heading{
+    margin-bottom : 35px;
 }
-.about-card h2{
-    font-size: 25px;
-    margin-bottom: 20px;
+.skill-heading h2{
+    margin-bottom :10px ;
+    font-size:32px;
 }
-.about-card p {
-    color: #999999;
-    font-size: 23px;
-    line-height: 1.6;
-    margin-bottom: 12px;
+.skill-heading > p:last-child{
+    font-size:16px;
+    color:var(--secondary-color);
 }
-.bottom-section {
-    max-width: 1100px;
-    margin: 40px auto;
-    padding: 0 20px;
-
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 25px;
-}
-.skills,
-.projects {
-    margin: 0;
-    padding: 0;
-    max-width: none;
-    min-width: 0;
-}
-.skills-card,
-.project-card {
-    background-color: #1a1a1a;
-    border: 2px solid white;
-    border-radius: 16px;
-    padding: 30px;
-    height: 100%;
-}
-.skills-card h2,
-.project-card h2 {
-    font-size: 25px;
-    margin-bottom: 25px;
-}
-.skills-list {
+.skills-grid {
     display: flex;
     flex-wrap: wrap;
-    gap: 10px;
+    gap: 20px;
 }
-.skill,
-.project {
-    border: 1px solid lightcyan;
-    padding: 14px 20px;
-    border-radius: 8px;
-    color: #bdbdbd;
-    font-size: 14px;
+
+.skill-card {
+    background-color: var(--card-color);
+    border-radius:var(--radius);
+    border:1px solid var(--border-color);
+    padding:30px;
+    box-shadow:var(--card-shadow);
+    transition: transform 0.3s ease,box-shadow 0.3s ease;
+    width :calc(50% - 10px);
+    
+}
+.skill-card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+.skill-icon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #FFF1E8;
+    color: var(--accent-color);
+    border-radius: 12px;
+    font-size: 23px;
+    margin-bottom: 20px;
+}
+.skill-card h3 {
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+.skill-list{
+    display:flex;
+    flex-wrap: wrap;
+    gap:10px;
+}
+.skill-list span{
+    background-color: #F5F5F3;
+    color: #444444;
+    border : 1px solid var(--border-color);
+    border-radius : 6px;
+    padding: 6px 13px;
+    font-size : 13px;
+    font-weight: 500;
+
+}
+.hero-image img {
+    width: 450px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 24px;
+    border: 5px solid white;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
 }
